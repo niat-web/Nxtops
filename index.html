@@ -326,7 +326,7 @@ window.KT = {"meta":{"title":"NXTOPS Knowledge Transfer","version":"1.0","date":
   var ROLE_BG = { student: "bg-blue", instructor: "bg-green", ase: "bg-purple", mentor: "bg-orange", "pool-manager": "bg-blue", crm: "bg-pink", ise: "bg-green",
     psm: "bg-purple", company: "bg-brown", cos: "bg-blue", coordinator: "bg-pink", "student-coordinator": "bg-gray", admin: "bg-red", pm: "bg-orange", developer: "bg-gray" };
   var OWNER_BG = { system: "var(--c-gray)", company: "var(--c-brown)" };
-  var HOME_CRUMB = ["📘 NXTOPS Knowledge Transfer Guide", "start-here"];
+  var HOME_CRUMB = ["📘 NXTOPS Guide", "start-here"];
 
   /* ---------- storage (optional) ---------- */
   var memory = {};
@@ -405,7 +405,7 @@ window.KT = {"meta":{"title":"NXTOPS Knowledge Transfer","version":"1.0","date":
       return '<tr><td><a class="link-row" href="#role-' + r.id + '" style="margin:0">' + emo(r.id) + "<span>" + esc(r.name) + '</span></a></td><td class="hide-sm"><code>' + esc(r.home) + "</code></td><td>" + esc(r.purpose) +
         "</td><td>" + r.features.length + '</td><td class="hide-sm">' + (videoCount(r) ? videoCount(r) + (r.fullVideo ? " + full" : "") : "Steps only") + "</td></tr>";
     }).join("");
-    return pageHead("home", "NXTOPS Knowledge Transfer Guide", null, "home-top") +
+    return pageHead("home", "NXTOPS Guide", null, "home-top") +
       callout("home", "bg-blue", "<p><strong>Welcome to NXTOPS.</strong> Pick your role below to open your guide: every feature you use, where to find it, the exact steps, screenshots, and a video of it being done in the app.</p>") +
       '<div class="columns">' +
       callout("one", "bg-gray", "<p><strong>Start here</strong></p><p>Read what NXTOPS is and how work flows from a student to a placement.</p>") +
@@ -730,7 +730,7 @@ window.KT = {"meta":{"title":"NXTOPS Knowledge Transfer","version":"1.0","date":
       for (var i = 0; i < cards.length; i++) setupFeature(cards[i]);
       buildToc();
       var title = main.querySelector("h1");
-      document.title = (title ? title.textContent + " · " : "") + "NXTOPS Knowledge Transfer Guide";
+      document.title = (title ? title.textContent + " · " : "") + "NXTOPS Guide";
     }
     currentRoute = r.nav;
     markNav(r.nav);

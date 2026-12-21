@@ -37,5 +37,6 @@ Each full walkthrough opens with "In this Next Ops guide, I'll explain all the f
 ## Notes
 
 - **Step links:** clicking a step jumps the video to the moment that step is spoken.
-- **Dummy data:** screenshots and videos were recorded in the real app on a test database. Every name, company, email and phone in them is invented.
-- **Steps not taken:** where a feature's last button would send email, call AI or change HubSpot, the Learning Portal or BigQuery, the guide shows everything up to that button. That button was never pressed, and the feature is marked "Documented from code".
+- **Practice data:** screenshots and videos were recorded in the real app, filled with practice data. Every name, company, email and phone number in them is made up.
+- **Plain language:** the guide is written for the people who use NXTOPS, not for developers. It explains what you see and what to do, in everyday words.
+- **Steps only:** where a feature's last button would send real emails or change real records, the guide shows everything up to that button and never presses it. Those features are marked "Steps only".
